@@ -1,11 +1,11 @@
 public class Main {
 
     public static void main(String[] args) {
-        // Тестирование методов будет здесь
+
     }
 
     public static Car[] getCarByBrend(Car[] cars, String brand) {
-        // Реализация метода
+
        int count = 0;
         for (Car car : cars) {
             if (car.getBrand().equals(brand)) {
@@ -24,7 +24,7 @@ public class Main {
     }
 
     public static Car[] getCarByBrendAndYearOperational(Car[] cars, String brand, int years) {
-        // Реализация метода
+    
         int currentYear = java.time.Year.now().getValue();
         int count = 0;
         for (Car car : cars) {
@@ -42,4 +42,4 @@ public class Main {
         }
         return result;
     }
-} // Ошибка, как было сказано в исходном коде, здесь
+} 
